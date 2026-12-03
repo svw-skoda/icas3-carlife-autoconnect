@@ -1,6 +1,6 @@
 # 部署验证记录
 
-测试车机：大众 ID.3（ICAS3 台架，AGL 主机名 `euto-v9`，Android 侧 "Full Android on SADKHR80"，实车已换 ID.6 12" 屏）
+软件版本：**2995**；测试车机：大众 ID.3（ICAS3 台架，AGL 主机名 `euto-v9`，Android 侧 "Full Android on SADKHR80"，实车已换 ID.6 12" 屏）
 抓包网卡：`wlap5`（手机连的是 5G AP，脚本用 `PCAP_IF=any` 兼容）
 测试时间：2026-12-03
 

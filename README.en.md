@@ -24,7 +24,7 @@ Cold boot (real power cycle): the service is up within 30 s of boot, connects on
 
 ## Requirements
 
-- Root access on the head unit (verified on ICAS3 / AGL `euto-v9`)
+- Root access on the head unit (verified on ICAS3 / AGL `euto-v9`, **vehicle software version 2995**)
 - Firmware provides: `/usr/sbin/tcpdump`, `/lge/app_ro/bin/rsi-send`, `/lge/app_ro/bin/rsi-subscribe`, `/bin/busybox.suid`, `/usr/bin/systemd-run`, `/bin/systemctl`
 - Interfaces `wlap` / `wlap2` / `wlap5` (2.4 GHz / 5 GHz APs)
 - `/lge/app_rw` and `/data/lge` writable

@@ -24,7 +24,7 @@
 
 ## 前置条件
 
-- 车机可 root（本方案在 `ICAS3 / AGL euto-v9` 上验证）
+- 车机可 root（本方案在 `ICAS3 / AGL euto-v9` 上验证，**车机软件版本 2995**）
 - 固件自带：`/usr/sbin/tcpdump`、`/lge/app_ro/bin/rsi-send`、`/lge/app_ro/bin/rsi-subscribe`、`/bin/busybox.suid`、`/usr/bin/systemd-run`、`/bin/systemctl`
 - 网卡：`wlap` / `wlap2` / `wlap5`（2.4G / 5G AP）
 - `/lge/app_rw` 可写、`/data/lge` 可写
