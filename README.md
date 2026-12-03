@@ -1,5 +1,7 @@
 # ICAS3 CarLife 自动连接
 
+**中文 | [English](README.en.md)**
+
 让大众 ID. 系列（ICAS3 车机，AGL / `euto-v9`）在手机发起**无线 CarLife** 时自动完成连接，不用再伸手点屏幕。
 
 原理：手机端 CarLife 发起时向热点广播 `UDP 7999`（每 2 秒一次，连上即停）。车机这边用 `tcpdump` 侦测到广播后，向 `spi-service`（`::49531`）发 `POST /phoneconnectionmanager/connections`，body 形如：
